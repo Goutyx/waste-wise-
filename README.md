@@ -209,4 +209,4 @@ The website uses Tailwind CSS for styling, making it easy to customize:
 
 ---
 
-**Made with ❤️ for a sustainable future**
+**Made with Human Intelligence**
